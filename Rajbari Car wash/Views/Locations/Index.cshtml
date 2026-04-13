@@ -1,0 +1,86 @@
+@{
+    ViewData["Title"] = "Our Locations";
+}
+
+<!-- Corporate Sub-Page Hero -->
+<div class="quality-banner py-5" style="background-color: var(--primary-color);">
+    <div class="container text-center text-white py-4">
+        <span class="section-tag mb-2" style="color: var(--accent-color);">Rajbari Car Wash</span>
+        <h1 class="display-title mb-2 text-white">Our Locations</h1>
+        <p class="lead mb-0 text-white-50">Find your nearest service centre</p>
+    </div>
+</div>
+
+<!-- Search Section -->
+<section class="py-4 bg-light border-bottom">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="input-group">
+                    <input type="text" class="form-control location-input" placeholder="Enter suburb or postcode">
+                    <button class="location-btn btn-danger" type="button">
+                        <i class="fas fa-location-arrow"></i>
+                    </button>
+                    <button class="btn btn-danger px-4" style="background-color: var(--accent-color); border: none;">Go</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="card-title mb-3">Rajbari Town Centre</h4>
+                        <p class="text-muted small mb-4"><i class="fas fa-map-marker-alt me-2"></i> 123 Rajbari Main Road, Rajbari Town</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-success">Open Today</span>
+                            <span class="text-muted small">Until 6:00 PM</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Online</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="card-title mb-3">Goalanda Plaza</h4>
+                        <p class="text-muted small mb-4"><i class="fas fa-map-marker-alt me-2"></i> Goalanda Bus Stand area, Goalanda</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-success">Open Today</span>
+                            <span class="text-muted small">Until 6:00 PM</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Online</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="card-title mb-3">Pangsha Market</h4>
+                        <p class="text-muted small mb-4"><i class="fas fa-map-marker-alt me-2"></i> Market Street, Pangsha</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-danger">Closed Now</span>
+                            <span class="text-muted small">Opens 8:00 AM</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Online</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

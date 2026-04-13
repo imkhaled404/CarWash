@@ -1,0 +1,112 @@
+@{
+    ViewData["Title"] = "Car Wash Services";
+}
+
+<!-- Corporate Sub-Page Hero -->
+<div class="quality-banner py-5" style="background-color: var(--primary-color);">
+    <div class="container text-center text-white py-4">
+        <span class="section-tag mb-2" style="color: var(--accent-color);">Rajbari Car Wash</span>
+        <h1 class="display-title mb-2 text-white">Hand Car Wash Services</h1>
+        <p class="lead mb-0 text-white-50">Compare our professional hand wash packages</p>
+    </div>
+</div>
+
+<!-- Comparison Table Section -->
+<section class="comparison-container py-5">
+    <div class="container">
+        <div class="table-responsive">
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th class="text-start" style="width: 40%;">Service Feature</th>
+                        <th>
+                            <div class="mb-2">Basic Water Clean</div>
+                            <div class="price-tag text-danger fw-bold fs-3">500 TK</div>
+                        </th>
+                        <th>
+                            <div class="mb-2">Standard Foam</div>
+                            <div class="price-tag text-danger fw-bold fs-3">800 TK</div>
+                        </th>
+                        <th>
+                            <div class="mb-2">Platinum Shine</div>
+                            <div class="price-tag text-danger fw-bold fs-3">1500 TK</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>100% Hand Wash & Chamois Dry</td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Wheels Cleaned</td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Tires Dressed</td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Dashboard & Console Dusted</td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Interior Windows Cleaned</td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Full Interior Vacuum</td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Door Jambs Cleaned</td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                    <tr>
+                        <td>Paint Protection Treatment</td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="empty-mark"></div></td>
+                        <td class="text-center"><div class="check-mark"><i class="fas fa-check"></i></div></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td></td>
+                        <td class="text-center py-4">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book btn-sm">Book Online</a>
+                        </td>
+                        <td class="text-center py-4">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book btn-sm">Book Online</a>
+                        </td>
+                        <td class="text-center py-4">
+                            <a asp-controller="Booking" asp-action="Index" class="btn btn-book btn-sm">Book Online</a>
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-light text-center">
+    <div class="container">
+        <h2 class="mb-4">Not sure which service is right for you?</h2>
+        <p class="mb-4">Our team can help you choose the best package for your vehicle.</p>
+        <a asp-controller="Home" asp-action="Contact" class="btn btn-outline-dark px-4 py-2">Contact Us</a>
+    </div>
+</section>

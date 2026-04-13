@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "RajbariCarWash/1.0.0": {
+        "runtime": {
+          "RajbariCarWash.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RajbariCarWash/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

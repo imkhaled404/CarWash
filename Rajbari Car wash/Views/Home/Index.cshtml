@@ -1,0 +1,330 @@
+﻿@{
+    ViewData["Title"] = "Professional Mobile Car Wash & Detailing Service";
+}
+
+<!-- Hero Section: Full Screen Cinematic Video -->
+<div class="hero-wrapper">
+    <div class="hero-video-container">
+        <iframe src="https://www.youtube.com/embed/kADVz0DbB7U?autoplay=1&mute=1&loop=1&playlist=kADVz0DbB7U&controls=0&showinfo=0&modestbranding=1&rel=0&iv_load_policy=3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="section-tag">Premium Car Care in Rajbari</span>
+                <h1 class="title">Corporate Standard <br>Detailing Excellence</h1>
+                <p class="lead mb-5 text-white-50 fs-4">Rajbari’s leading professional mobile car wash provider. We bring the sparkle back to your luxury vehicle at your doorstep.</p>
+                
+                <div class="search-wrapper mb-5" style="max-width: 600px;">
+                    <div class="input-group input-group-lg shadow-lg">
+                        <input type="text" class="form-control rounded-0 border-0 ps-4" placeholder="Enter your Location in Rajbari (e.g. Town, Goalanda)">
+                        <button class="btn btn-danger rounded-0 px-5 fw-bold" type="button">FIND US</button>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3">
+                    <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Your Wash Now</a>
+                    <a href="https://wa.me/8801923000000" class="btn btn-success rounded-0 px-4 py-3 fw-bold"><i class="fab fa-whatsapp me-2"></i> WhatsApp Booking</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Improved About Section based on screenshot -->
+<section class="section-padding bg-white">
+    <div class="container text-center mb-5">
+        <div class="d-inline-flex align-items-center mb-3">
+            <div style="width: 30px; height: 1px; background-color: var(--accent-color); margin-right: 15px;"></div>
+            <span class="fw-bold fs-6 text-uppercase" style="letter-spacing: 2px; color: var(--accent-color);">Redefining Auto Detailing</span>
+        </div>
+        <h2 class="display-title" style="color: var(--primary-color); font-size: 2.8rem; margin-bottom: 20px;">We Make Car Washing Easy</h2>
+        <p class="text-muted mx-auto" style="max-width: 700px; font-size: 1.1rem;">
+            Experience a showroom-quality shine right at your doorstep in Rajbari. No more waiting in lines, no more wasted weekends.
+        </p>
+    </div>
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <p class="text-muted mb-4">
+                    Traffic shouldn't keep you from a clean car. Why waste time driving to a car wash? We come to you. Our team will come to your home in Rajbari Town, Goalanda, Pangsha, or Kalukhali.
+                </p>
+                <p class="text-muted mb-4">
+                    We are a team of 3 partners. We use premium cleaning products like Snow Foam. We clean your engine properly. We are here to make your life easier.
+                </p>
+                <div class="goal-box">
+                    <p class="mb-0"><strong>Our Goal:</strong> To provide the best on-call car wash service in Rajbari.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-hero-img">
+                    <img src="/images/about-hero.jpg" class="img-fluid rounded-4 shadow-lg" alt="Mobile Auto Spa Team">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section (Corporate Light) -->
+<section class="section-padding bg-corporate">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-tag">Service Packages</span>
+            <h2 class="display-title">Choose Your Detail</h2>
+        </div>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4">
+                <div class="service-card shadow-sm">
+                    <h3 class="service-name">Basic Water Clean</h3>
+                    <div class="price-box">
+                        <span class="price">500</span>
+                        <span class="currency">TK</span>
+                    </div>
+                    <ul class="list-unstyled mb-5 text-start">
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> 100% Hand Wash & Dry</li>
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> Wheel & Rim Cleaning</li>
+                    </ul>
+                    <a asp-controller="Booking" asp-action="Index" class="btn btn-book w-100">Select Package</a>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="service-card popular shadow-lg">
+                    <h3 class="service-name">Standard Foam</h3>
+                    <div class="price-box">
+                        <span class="price">800</span>
+                        <span class="currency">TK</span>
+                    </div>
+                    <ul class="list-unstyled mb-5 text-start">
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> Premium Snow Foam</li>
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> Interior Deep Vacuum</li>
+                    </ul>
+                    <a asp-controller="Booking" asp-action="Index" class="btn btn-book w-100" style="background-color: var(--primary-color);">Book Standard</a>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="service-card shadow-sm">
+                    <h3 class="service-name">Platinum Shine</h3>
+                    <div class="price-box">
+                        <span class="price">1500</span>
+                        <span class="currency">TK</span>
+                    </div>
+                    <ul class="list-unstyled mb-5 text-start">
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> Engine Deep Detailing</li>
+                        <li class="mb-3"><i class="fas fa-check text-danger me-2"></i> Paint Corection</li>
+                    </ul>
+                    <a asp-controller="Booking" asp-action="Index" class="btn btn-book w-100">Select Package</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us Section (WHITE THEME TO AVOID NAVY OVERLAP) -->
+<section class="section-padding bg-white">
+    <div class="container text-center mb-5">
+        <h2 class="display-title" style="color: var(--primary-color);">Why Choose Us</h2>
+        <p class="text-muted">We are growing fast in Rajbari.</p>
+    </div>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-box bg-light border-0 shadow-sm">
+                    <h4 style="color: var(--accent-color);">Time-Saving</h4>
+                    <p class="text-dark">Skip 3 hours of traffic hassle. We bring the service to your location while you work.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-box bg-light border-0 shadow-sm">
+                    <h4 style="color: var(--accent-color);">Good Quality</h4>
+                    <p class="text-dark">We use premium wax and clean water. No water spots, just a showroom finish.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-box bg-light border-0 shadow-sm">
+                    <h4 style="color: var(--accent-color);">Reliable</h4>
+                    <p class="text-dark">Our 4-partner team ensures top standards in quality and customer service.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-box bg-light border-0 shadow-sm">
+                    <h4 style="color: var(--accent-color);">Eco-Smart</h4>
+                    <p class="text-dark">Minimal water use and no harsh chemicals that damage your car's paint.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Foundation Section (NAVY SLANTED) -->
+<section class="slanted-bg">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="automania-card">
+                    <img src="/images/foundation.png" alt="Our Foundation">
+                    <h3>Our Foundation</h3>
+                    <p>Rajbari Mobile Car Wash Service was founded at the end of 2017. Our goal is to provide world class car and bike wash detailing at your doorstep.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="automania-card">
+                    <img src="/images/mission.jpg" alt="Our Mission">
+                    <h3>Our Mission</h3>
+                    <p>To provide exceptional car detailing services that exceed customer expectations every single time.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="automania-card">
+                    <img src="/images/team.jpg" alt="Our Team">
+                    <h3>Our Team</h3>
+                    <p>Our technicians are passionate about cars and dedicated to perfection in every single detail.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quality Guaranteed Strip (RED) -->
+<section class="quality-banner text-center">
+    <div class="container">
+        <h2 class="display-title mb-4">Quality Guaranteed</h2>
+        <ul>
+            <li><i class="fas fa-check-circle"></i> 100% Hand Washed</li>
+            <li><i class="fas fa-check-circle"></i> Quality Guaranteed</li>
+            <li><i class="fas fa-check-circle"></i> SMS When Ready</li>
+            <li><i class="fas fa-check-circle"></i> 1.1+ Million Cleaned</li>
+        </ul>
+        <a asp-controller="Booking" asp-action="Index" class="btn btn-light btn-lg px-5 fw-bold text-danger rounded-0">BOOK ONLINE</a>
+    </div>
+</section>
+
+<!-- Customer Stories Section -->
+<section class="section-padding bg-white">
+    <div class="container text-center mb-5">
+        <h2 class="display-title" style="color: var(--secondary-color);">Customer Stories</h2>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="owl-carousel testimonial-carousel">
+                    <!-- Story 1 -->
+                    <div class="item">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="testimonial-text">"Finally, a shine that lasts after running through Kalukhali roads! The team doesn't bug me for water or bucket, they bring everything they need."</p>
+                            <p class="testimonial-author text-end">— Ahmed Munir, Kalukhali</p>
+                        </div>
+                    </div>
+                    <!-- Story 2 -->
+                    <div class="item">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="testimonial-text">"Perfect for my Corolla—The team was very punctual in Goalanda and the engine detailing is top-notch."</p>
+                            <p class="testimonial-author text-end">— Tanvir, Goalanda</p>
+                        </div>
+                    </div>
+                    <!-- Story 3 -->
+                    <div class="item">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="testimonial-text">"The best mobile car wash in Rajbari Town hands down. So much more convenient than waiting in a queue at the local garage."</p>
+                            <p class="testimonial-author text-end">— Saifur, Rajbari Town</p>
+                        </div>
+                    </div>
+                    <!-- Story 4 -->
+                    <div class="item">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="testimonial-text">"Really impressed by the eco-friendly products. No mess left behind in my driveway in Pangsha, just a perfectly polished SUV."</p>
+                            <p class="testimonial-author text-end">— Hassan, Pangsha</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Blocks Section -->
+<section class="section-padding bg-white">
+    <div class="container text-center mb-5">
+        <div class="d-inline-flex align-items-center mb-3">
+            <div style="width: 30px; height: 1px; background-color: var(--accent-color); margin-right: 15px;"></div>
+            <span class="fw-bold fs-6">Contact The Rajbari Car Wash Team</span>
+        </div>
+        <h2 class="contact-header-text mb-4">Want To Get In Touch?</h2>
+        <p class="text-muted mx-auto" style="max-width: 800px;">
+            Whether you're a customer with some feedback or are exploring starting your own car washing business, we'd love to hear from you. Just click on the relevant box below and we'll get back to you.
+        </p>
+    </div>
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4">
+                <div class="contact-card shadow-lg" style="background-image: url('/images/contact1.jpg');">
+                    <div class="contact-card-content">
+                        <h4>Customer Feedback</h4>
+                        <p>If you have any feedback or suggestions for us, please don't hesitate to get in touch.</p>
+                        <a href="/Home/Contact" class="btn btn-danger rounded-0 px-4">Submit Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="contact-card shadow-lg" style="background-image: url('/images/contact2.jpg');">
+                    <div class="contact-card-content">
+                        <h4>Franchising</h4>
+                        <p>Want to start your own Rajbari Car Wash franchise? We'd love to hear from you. Click below to register your interest.</p>
+                        <a href="/Home/Contact" class="btn btn-danger rounded-0 px-4">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="contact-card shadow-lg" style="background-image: url('/images/contact3.jpg');">
+                    <div class="contact-card-content">
+                        <h4>Join Our Team</h4>
+                        <p>Want to be part of a passionate and driven team? There's plenty of opportunities at Rajbari's leading car wash network.</p>
+                        <a href="/Home/Contact" class="btn btn-danger rounded-0 px-4">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Restored Red Subscription Section -->
+<section class="py-5 bg-danger text-white">
+    <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between text-center text-lg-start">
+        <div class="mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-2">Save up to 30% with Monthly Subscriptions!</h2>
+            <p class="lead mb-0 opacity-75">Get your car professionally cleaned 4 times a month at a fixed corporate rate.</p>
+        </div>
+        <a asp-controller="Booking" asp-action="Index" class="btn btn-light btn-lg px-5 fw-bold text-danger rounded-0">VIEW PACKAGES</a>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        $(document).ready(function(){
+            $(".testimonial-carousel").owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2
+                    },
+                    992: {
+                        items: 2
+                    }
+                }
+            });
+        });
+    </script>
+}

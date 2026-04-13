@@ -1,0 +1,74 @@
+@{
+    ViewData["Title"] = "FAQs";
+}
+
+<!-- Corporate Sub-Page Hero -->
+<div class="quality-banner py-5" style="background-color: var(--primary-color);">
+    <div class="container text-center text-white py-4">
+        <span class="section-tag mb-2" style="color: var(--accent-color);">Rajbari Car Wash</span>
+        <h1 class="display-title mb-2 text-white">Frequently Asked Questions</h1>
+        <p class="lead mb-0 text-white-50">Everything you need to know about our mobile service.</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="accordion shadow-sm" id="faqAccordion" style="border-radius: 20px; overflow: hidden;">
+                    <div class="accordion-item border-0 mb-3 shadow-sm rounded-4">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                Do I need to be present during the service?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted p-4">
+                                No, as long as we have access to the vehicle and enough space around it, you don't need to be there. We will notify you once the job is complete.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item border-0 mb-3 shadow-sm rounded-4">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Do you need access to water or electricity?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted p-4">
+                                Our mobile units are fully self-sufficient. We carry our own water supply and power generators, so we can wash your car anywhere!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3 shadow-sm rounded-4">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                How long does a Full Detail take?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted p-4">
+                                A Full Detail usually takes between 3 to 5 hours depending on the size and condition of the vehicle.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3 shadow-sm rounded-4">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                What if it rains on my booking day?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted p-4">
+                                In case of bad weather, we will contact you to reschedule for the next available sunny slot at no extra cost.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

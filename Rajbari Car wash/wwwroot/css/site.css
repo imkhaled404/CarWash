@@ -1,0 +1,632 @@
+/* Design System for Rajbari Mobile Car Wash Service */
+/* CORPORATE PROFESSIONAL CLONE: Star Car Wash + Automania Fusion */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oxanium:wght@400;700;800&display=swap');
+
+:root {
+  --primary-color: #0b1c3c;
+  /* Navy Blue */
+  --accent-color: #e31e24;
+  /* Red */
+  --accent-hover: #c1171d;
+  --bg-footer: #ededed;
+  /* Light Gray for Footer */
+  --footer-red: #c63231;
+  /* Specific Red for Footer */
+  --gold-accent: #ffd700;
+  /* For highlighting features */
+  --dark-bg: #080808;
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --bg-light: #f5f7fa;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-primary);
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: 'Oxanium', sans-serif;
+  font-weight: 800;
+}
+
+/* Header & Nav */
+.navbar {
+  background-color: var(--primary-color) !important;
+  padding: 1.2rem 0;
+  border-bottom: 3px solid var(--accent-color);
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  color: #fff !important;
+  letter-spacing: -1px;
+}
+
+.corporate-navbar {
+  background: rgba(11, 28, 60, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 0;
+  transition: all 0.3s ease;
+}
+
+.goal-box {
+  background-color: #f1f7ff;
+  border-left: 4px solid #007bff;
+  padding: 20px;
+  border-radius: 4px;
+  margin-top: 30px;
+}
+
+.about-features i {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  width: 40px;
+}
+
+.about-image-wrap {
+  position: relative;
+  padding: 20px;
+}
+
+.about-image-wrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80%;
+  height: 80%;
+  border: 10px solid var(--accent-color);
+  z-index: 0;
+}
+
+.about-image-wrap img {
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0 10px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.btn-book {
+  background-color: var(--accent-color);
+  color: #fff;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  padding: 14px 30px;
+  border-radius: 0;
+  border: none;
+  transition: var(--transition);
+  letter-spacing: 1px;
+}
+
+.btn-book:hover {
+  background-color: #fff;
+  color: var(--accent-color);
+  box-shadow: 0 10px 30px rgba(227, 30, 36, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Hero Section - Full Screen */
+.hero-wrapper {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.hero-video-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero-video-container iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw;
+  /* 16:9 Aspect Ratio */
+  min-height: 100vh;
+  min-width: 177.77vh;
+  /* 16:9 Aspect Ratio */
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 1;
+  /* Pure clarity as per static file */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(11, 28, 60, 0.75) 0%, rgba(11, 28, 60, 0.3) 100%);
+  z-index: 2;
+}
+
+.hero-content {
+  z-index: 3;
+  color: #fff;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hero-content .title {
+  font-size: 5rem;
+  text-transform: uppercase;
+  line-height: 0.95;
+  margin-bottom: 25px;
+}
+
+/* Section Styling */
+.section-padding {
+  padding: 100px 0;
+}
+
+.bg-corporate {
+  background-color: var(--bg-light);
+}
+
+.section-tag {
+  color: var(--accent-color);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.display-title {
+  font-size: 3.5rem;
+  margin-bottom: 40px;
+  line-height: 1.1;
+}
+
+/* Service Cards (Corporate Style) */
+.service-card {
+  background: #fff;
+  padding: 60px 40px;
+  border: 1px solid #eee;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(5px);
+}
+
+.service-card:hover {
+  border-color: var(--accent-color);
+  transform: translateY(-15px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.service-card.popular {
+  background: #fff;
+  border: 3px solid var(--accent-color);
+}
+
+.service-card.popular::before {
+  content: "MOST POPULAR";
+  position: absolute;
+  top: 20px;
+  right: -35px;
+  background: var(--accent-color);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 5px 40px;
+  transform: rotate(45deg);
+}
+
+.service-name {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.price-box {
+  margin-bottom: 30px;
+}
+
+.price-box .price {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.price-box .currency {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+/* Auto Mania Card Style (Foundation, Mission, Team) */
+.automania-card {
+  background: #fff;
+  border: 2px solid var(--primary-color);
+  border-radius: 25px;
+  padding: 30px;
+  height: 100%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.automania-card img {
+  border-radius: 20px;
+  margin-bottom: 25px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.automania-card h3 {
+  color: var(--primary-color);
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.automania-card p {
+  font-size: 0.95rem;
+  color: #444;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+/* Slanted Background for Mission Section */
+.slanted-bg {
+  position: relative;
+  padding: 120px 0;
+}
+
+.slanted-bg::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-color);
+  clip-path: polygon(0 20%, 100% 0, 100% 100%, 0% 100%);
+  z-index: -1;
+}
+
+/* Footer (Auto Mania Light Style) */
+.footer-automania {
+  background-color: var(--bg-footer);
+  border-top: 5px solid var(--footer-red);
+  padding: 60px 0 0;
+  color: #333;
+}
+
+.footer-automania .footer-title {
+  color: #2b2b2b;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.footer-automania .footer-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--footer-red);
+}
+
+.footer-automania .contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.footer-automania .contact-item i {
+  color: var(--primary-color);
+  width: 30px;
+  font-size: 1.2rem;
+}
+
+.footer-automania .social-red a {
+  color: var(--footer-red);
+  font-size: 1.8rem;
+  margin-right: 15px;
+  transition: var(--transition);
+}
+
+.footer-automania .social-red a:hover {
+  transform: scale(1.2);
+  color: var(--primary-color);
+}
+
+/* WhatsApp Floating Icon */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 40px;
+  right: 40px;
+  background-color: #25d366;
+  color: #FFF;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.whatsapp-float:hover {
+  background-color: #128c7e;
+  transform: scale(1.1);
+  color: #fff;
+}
+
+.whatsapp-float i {
+  margin-top: 2px;
+}
+
+/* Pulsing effect */
+.whatsapp-float::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
+  background-color: #25d366;
+  z-index: -1;
+  animation: whatsapp-pulse 2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.footer-link {
+  color: #999;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 15px;
+  transition: var(--transition);
+}
+
+.footer-link:hover {
+  color: var(--accent-color);
+}
+
+.copyright-bar {
+  background: #000;
+  padding: 30px 0;
+  margin-top: 80px;
+  border-top: 1px solid #222;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+/* --- NEW SECTIONS --- */
+
+/* Why Choose Us Section */
+.bg-navy-dark {
+  background-color: #0b1c3c !important;
+  color: white;
+}
+
+.feature-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  height: 100%;
+  transition: transform 0.3s ease;
+  border-radius: 8px;
+}
+
+.feature-box:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.feature-box h4 {
+  color: #ffc107;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Quality Guarantee Banner */
+.quality-banner {
+  background-color: var(--primary-color) !important;
+  color: white;
+  padding: 60px 0;
+}
+
+.quality-banner ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px 40px;
+  margin-bottom: 30px;
+}
+
+.quality-banner li {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.quality-banner li i {
+  margin-right: 10px;
+}
+
+/* Customer Stories */
+.testimonial-card {
+  background: white;
+  padding: 50px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+  height: 100%;
+  position: relative;
+  border-top: 4px solid var(--primary-color);
+}
+
+.testimonial-card i.fa-quote-left {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  font-size: 2.5rem;
+  color: #f8f9fa;
+  z-index: 0;
+}
+
+.testimonial-text {
+  font-style: italic;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+  font-size: 1.05rem;
+}
+
+.testimonial-author {
+  font-weight: 700;
+  color: var(--secondary-color);
+  font-size: 0.95rem;
+}
+
+/* Contact Blocks */
+.contact-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 35px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  transition: var(--transition);
+}
+
+.contact-card:hover {
+  transform: scale(1.02);
+}
+
+.contact-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.9) 100%);
+  z-index: 1;
+}
+
+.contact-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-card h4 {
+  font-weight: 800;
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+/* Contact Blocks (Want to Get In Touch) */
+.contact-header-text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.contact-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.contact-card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px;
+  color: white;
+}
+
+.contact-card-content h4 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.contact-card-content p {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}

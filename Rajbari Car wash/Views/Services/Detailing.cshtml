@@ -1,0 +1,52 @@
+@{
+    ViewData["Title"] = "Car Detailing Services";
+}
+
+<!-- Sub-page Hero -->
+<section class="sub-hero">
+    <div class="container">
+        <h1>Car Detailing Services</h1>
+        <p class="lead text-white-50">Deep restoration for your vehicle</p>
+    </div>
+</section>
+
+<!-- Detailing Content -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center mb-5">
+            <div class="col-lg-6">
+                <img src="https://www.starcarwash.com.au/img/pages/detailing/banner.jpg" class="img-fluid rounded shadow" alt="Detialing">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="mb-4">Full Interior Detailing</h2>
+                <p>Our interior detailing service goes beyond a normal vacuum. We deep clean every surface, condition leather, and shampoo carpets to restore that new car smell and feel.</p>
+                <ul class="list-unstyled mb-4">
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Carpet & Floor Mat Shampooing</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Leather Seat Cleaning & Conditioning</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Door Panels & Console Deep Clean</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Odour Neutralizing Treatment</li>
+                </ul>
+                <div class="price-tag text-danger fw-bold fs-2 mb-4">From $120</div>
+                <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Interior Detail</a>
+            </div>
+        </div>
+
+        <div class="row g-5 align-items-center flex-row-reverse mb-5">
+            <div class="col-lg-6">
+                <img src="https://www.starcarwash.com.au/img/pages/detailing/banner-paint.jpg" class="img-fluid rounded shadow" alt="Paint Protection">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="mb-4">Paint Protection & Restoration</h2>
+                <p>Restore your vehicle's gloss and protect it from the elements. We use high-quality clay bars and waxes to ensure a long-lasting shine.</p>
+                <ul class="list-unstyled mb-4">
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Clay Bar Decontamination</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> High-Speed Machine Polishing</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Hard Wax or Ceramic Protection</li>
+                    <li class="mb-2"><i class="fas fa-check text-danger me-2"></i> Wheel & Chrome Polishing</li>
+                </ul>
+                <div class="price-tag text-danger fw-bold fs-2 mb-4">From $150</div>
+                <a asp-controller="Booking" asp-action="Index" class="btn btn-book">Book Paint Restoration</a>
+            </div>
+        </div>
+    </div>
+</section>
